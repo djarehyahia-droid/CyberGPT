@@ -1,0 +1,9 @@
+backend/.env
+CyberGPT-keys.txt
+*.keystore
+*.jks
+local.properties
+.gradle/
+build/
+app/build/
+backend/node_modules/
