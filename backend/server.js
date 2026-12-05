@@ -125,7 +125,7 @@ async function requireLicense(req, res, next) {
   } catch { res.status(503).json({ error: "تعذر التحقق من الترخيص." }); }
 }
 
-app.post("/chat", requireLicense, async (req, res) => {
+app.post("/chat", async (req, res) => {
   try {
     if (!process.env.AI_API_KEY) {
       return res.status(503).json({ error: "لم يتم إعداد AI_API_KEY على الخادم." });
