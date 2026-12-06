@@ -7,3 +7,11 @@ local.properties
 build/
 app/build/
 backend/node_modules/
+
+# Local backups and Gradle distribution
+backup/
+backup-*.kt
+backup-*.kts
+gradle-8.9/
+gradle-8.9-bin.zip
+.gradle/
